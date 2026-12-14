@@ -3,5 +3,8 @@ vendor.boot.project_name=17801
 # Bluetooth
 bluetooth.device.default_name=OnePlus 5T
 
+# Device name
+ro.product.marketname=OnePlus 5T
+
 # USB
 vendor.usb.product_string=OnePlus 5T
