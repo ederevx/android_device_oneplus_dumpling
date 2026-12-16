@@ -9,6 +9,7 @@ $(call inherit-product, vendor/oneplus/dumpling/dumpling-vendor.mk)
 # Overlays
 PRODUCT_PACKAGES += \
     DumplingFrameworksResTarget \
+    DumplingKeyHandlerResTarget \
     DumplingLineagePlatformResTarget \
     DumplingSettingsProviderResTarget \
     DumplingSettingsResTarget \
